@@ -17,8 +17,16 @@ public class TaskController {
         );
     }
     @GetMapping("/tasks/1")
-    public Map<String, String> getSingleTask() {
+    public Map<String, String> getTask1() {
         return Map.of("id", "1", "title", "Learn Spring Boot Updated");
+    }
+    @GetMapping("/tasks/2")
+    public Map<String, String> getTask2() {
+        return Map.of("id", "2", "title", "Build my first API Updated");
+    }
+    @GetMapping("/tasks/3")
+    public Map<String, String> getTask3() {
+        return Map.of("id", "3", "title", "Upload project to GitHub Updated");
     }
 
 }
