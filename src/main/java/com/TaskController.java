@@ -18,7 +18,7 @@ public class TaskController {
     }
     @GetMapping("/tasks/1")
     public Map<String, String> getSingleTask() {
-        return Map.of("id", "1", "title", "Learn Spring Boot");
+        return Map.of("id", "1", "title", "Learn Spring Boot Updated");
     }
 
 }
